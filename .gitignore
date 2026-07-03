@@ -1,0 +1,34 @@
+# Python 虚拟环境（千万别把几个G的环境传上去）
+venv/
+.env/
+env/
+.venv/
+
+# Jupyter Notebook 缓存
+.ipynb_checkpoints/
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# AI 模型权重文件（GitHub 限制单文件 100MB，这些通常很大）
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.h5
+
+# 常见大型数据集格式（按需取消注释）
+# *.csv
+# *.zip
+# *.tar.gz
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+
+# 忽略根目录下的 data 文件夹及其所有内容
+data/
