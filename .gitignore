@@ -1,34 +1,20 @@
-# Python 虚拟环境（千万别把几个G的环境传上去）
-venv/
-.env/
-env/
-.venv/
+# 预训练模型权重（体积大，不入库）
+PretrainModel/
 
-# Jupyter Notebook 缓存
-.ipynb_checkpoints/
+# 数据集（体积大，不入库）
+data/
 
-# Python 编译缓存
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.egg-info/
+.ipynb_checkpoints/
 
-# AI 模型权重文件（GitHub 限制单文件 100MB，这些通常很大）
-*.pt
-*.pth
-*.bin
-*.onnx
-*.safetensors
-*.h5
+# 虚拟环境
+.venv/
+venv/
+env/
 
-# 常见大型数据集格式（按需取消注释）
-# *.csv
-# *.zip
-# *.tar.gz
-
-# IDE 配置
+# IDE
 .vscode/
 .idea/
-*.swp
-
-# 忽略根目录下的 data 文件夹及其所有内容
-data/
